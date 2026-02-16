@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<krpano>
+
+<!-- ************************ -->
+<!--         Messages         -->
+<!-- ************************ -->
+
+  <data name="ru_project_title"><![CDATA[New Project]]></data>
+
+
+
+  <data name="ru_pano400_title"><![CDATA[Street View 360_01]]></data>
+  <data name="ru_spotpoint402_tooltip"><![CDATA[Вихід на плапформу ст. Лвів-Скнилів_(1)]]></data>
+
+
+  <data name="ru_pano396_title"><![CDATA[Вихід на плапформу ст. Лвів-Скнилів_(1)]]></data>
+  <data name="ru_spotpoint405_tooltip"><![CDATA[По платформі біля ескалатора_(2)]]></data>
+  <data name="ru_spotpoint419_tooltip"><![CDATA[Сходи_(5)]]></data>
+
+
+  <data name="ru_pano403_title"><![CDATA[По платформі біля ескалатора_(2)]]></data>
+  <data name="ru_spotpoint408_tooltip"><![CDATA[По платформі біля ліфта_(3)]]></data>
+  <data name="ru_spotpoint416_tooltip"><![CDATA[Вихід на плапформу ст. Лвів-Скнилів_(1)]]></data>
+  <data name="ru_spotpoint434_tooltip"><![CDATA[Сходи_(9)]]></data>
+
+
+  <data name="ru_pano406_title"><![CDATA[По платформі біля ліфта_(3)]]></data>
+  <data name="ru_spotpoint413_tooltip"><![CDATA[По платформі біля сходів_(4)]]></data>
+  <data name="ru_spotpoint415_tooltip"><![CDATA[По платформі біля ескалатора_(2)]]></data>
+  <data name="ru_spotpoint443_tooltip"><![CDATA[Сходи_(10)]]></data>
+
+
+  <data name="ru_pano411_title"><![CDATA[По платформі біля сходів_(4)]]></data>
+  <data name="ru_spotpoint414_tooltip"><![CDATA[По платформі біля ліфта_(3)]]></data>
+  <data name="ru_spotpoint482_tooltip"><![CDATA[Сходи_(17)]]></data>
+
+
+  <data name="ru_pano417_title"><![CDATA[Сходи_(5)]]></data>
+  <data name="ru_spotpoint420_tooltip"><![CDATA[Вихід на плапформу ст. Лвів-Скнилів_(1)]]></data>
+  <data name="ru_spotpoint423_tooltip"><![CDATA[Сходи_(6)]]></data>
+
+
+  <data name="ru_pano421_title"><![CDATA[Сходи_(6)]]></data>
+  <data name="ru_spotpoint424_tooltip"><![CDATA[Сходи_(5)]]></data>
+  <data name="ru_spotpoint427_tooltip"><![CDATA[Тунель_(7)]]></data>
+
+
+  <data name="ru_pano425_title"><![CDATA[Тунель_(7)]]></data>
+  <data name="ru_spotpoint428_tooltip"><![CDATA[Сходи_(6)]]></data>
+  <data name="ru_spotpoint449_tooltip"><![CDATA[Тунель_(12)]]></data>
+
+
+  <data name="ru_pano429_title"><![CDATA[Тунель ескалатор_(8)]]></data>
+  <data name="ru_spotpoint437_tooltip"><![CDATA[Сходи_(9)]]></data>
+  <data name="ru_spotpoint440_tooltip"><![CDATA[Сходи_(10)]]></data>
+  <data name="ru_spotpoint448_tooltip"><![CDATA[Тунель_(12)]]></data>
+
+
+  <data name="ru_pano432_title"><![CDATA[Сходи_(9)]]></data>
+  <data name="ru_spotpoint435_tooltip"><![CDATA[Тунель ескалатор_(8)]]></data>
+  <data name="ru_spotpoint436_tooltip"><![CDATA[По платформі біля ескалатора_(2)]]></data>
+
+
+  <data name="ru_pano438_title"><![CDATA[Сходи_(10)]]></data>
+  <data name="ru_spotpoint441_tooltip"><![CDATA[Тунель ескалатор_(8)]]></data>
+  <data name="ru_spotpoint442_tooltip"><![CDATA[По платформі біля ліфта_(3)]]></data>
+
+
+  <data name="ru_pano444_title"><![CDATA[Тунель_(12)]]></data>
+  <data name="ru_spotpoint446_tooltip"><![CDATA[Тунель_(7)]]></data>
+  <data name="ru_spotpoint447_tooltip"><![CDATA[Тунель ескалатор_(8)]]></data>
+  <data name="ru_spotpoint452_tooltip"><![CDATA[Тунель_(11)]]></data>
+
+
+  <data name="ru_pano450_title"><![CDATA[Тунель_(11)]]></data>
+  <data name="ru_spotpoint453_tooltip"><![CDATA[Тунель_(12)]]></data>
+  <data name="ru_spotpoint456_tooltip"><![CDATA[Тунель Східн-ПД_(13)]]></data>
+  <data name="ru_spotpoint469_tooltip"><![CDATA[Тунель_(16)]]></data>
+  <data name="ru_spotpoint485_tooltip"><![CDATA[Тунель Зах-ПН_(19)]]></data>
+
+
+  <data name="ru_pano454_title"><![CDATA[Тунель Східн-ПД_(13)]]></data>
+  <data name="ru_spotpoint458_tooltip"><![CDATA[Тунель_(11)]]></data>
+  <data name="ru_spotpoint462_tooltip"><![CDATA[Ускалатор Східн-ПД_(14)]]></data>
+
+
+  <data name="ru_pano459_title"><![CDATA[Ускалатор Східн-ПД_(14)]]></data>
+  <data name="ru_spotpoint461_tooltip"><![CDATA[Тунель Східн-ПД_(13)]]></data>
+  <data name="ru_spotpoint465_tooltip"><![CDATA[Вокзал Східн-ПД_(15)]]></data>
+
+
+  <data name="ru_pano463_title"><![CDATA[Вокзал Східн-ПД_(15)]]></data>
+  <data name="ru_spotpoint466_tooltip"><![CDATA[Ускалатор Східн-ПД_(14)]]></data>
+
+
+  <data name="ru_pano467_title"><![CDATA[Тунель_(16)]]></data>
+  <data name="ru_spotpoint470_tooltip"><![CDATA[Тунель_(11)]]></data>
+  <data name="ru_spotpoint475_tooltip"><![CDATA[Тунель Сходи_(18)]]></data>
+
+
+  <data name="ru_pano473_title"><![CDATA[Тунель Сходи_(18)]]></data>
+  <data name="ru_spotpoint476_tooltip"><![CDATA[Тунель_(16)]]></data>
+  <data name="ru_spotpoint480_tooltip"><![CDATA[Сходи_(17)]]></data>
+
+
+  <data name="ru_pano477_title"><![CDATA[Сходи_(17)]]></data>
+  <data name="ru_spotpoint479_tooltip"><![CDATA[Тунель Сходи_(18)]]></data>
+  <data name="ru_spotpoint481_tooltip"><![CDATA[По платформі біля сходів_(4)]]></data>
+
+
+  <data name="ru_pano483_title"><![CDATA[Тунель Зах-ПН_(19)]]></data>
+  <data name="ru_spotpoint486_tooltip"><![CDATA[Тунель_(11)]]></data>
+  <data name="ru_spotpoint489_tooltip"><![CDATA[Сходи Зах-ПН_(20)]]></data>
+
+
+  <data name="ru_pano487_title"><![CDATA[Сходи Зах-ПН_(20)]]></data>
+  <data name="ru_spotpoint490_tooltip"><![CDATA[Тунель Зах-ПН_(19)]]></data>
+  <data name="ru_spotpoint493_tooltip"><![CDATA[Сходи Зах-ПН_(21)]]></data>
+
+
+  <data name="ru_pano491_title"><![CDATA[Сходи Зах-ПН_(21)]]></data>
+  <data name="ru_spotpoint494_tooltip"><![CDATA[Сходи Зах-ПН_(20)]]></data>
+  <data name="ru_spotpoint499_tooltip"><![CDATA[Вокзал Зах-ПН_(22)]]></data>
+
+
+  <data name="ru_pano497_title"><![CDATA[Вокзал Зах-ПН_(22)]]></data>
+  <data name="ru_spotpoint500_tooltip"><![CDATA[Сходи Зах-ПН_(21)]]></data>
+
+
+
+
+
+
+  <data name="ru_contextmenuopenFsLabel"><![CDATA[Enter Fullscreen]]></data>
+  <data name="ru_contextmenucloseFsLabel"><![CDATA[Exit Fullscreen]]></data>
+  <data name="ru_contextmenunormallabel"><![CDATA[Normal View]]></data>
+  <data name="ru_contextmenuarchitecturallabel"><![CDATA[Architectural View]]></data>
+  <data name="ru_contextmenulittleplanetlabel"><![CDATA[Little Planet View]]></data>
+  <data name="ru_controlBar_classiczoomInTip"><![CDATA[Zoom in]]></data>
+  <data name="ru_controlBar_classiczoomOutTip"><![CDATA[Zoom out]]></data>
+  <data name="ru_controlBar_classicmoveLeftTip"><![CDATA[Move left]]></data>
+  <data name="ru_controlBar_classicmoveRightTip"><![CDATA[Move right]]></data>
+  <data name="ru_controlBar_classicmoveUpTip"><![CDATA[Move up]]></data>
+  <data name="ru_controlBar_classicmoveDownTip"><![CDATA[Move down]]></data>
+  <data name="ru_controlBar_classicopenFsTip"><![CDATA[Enter fullscreen]]></data>
+  <data name="ru_controlBar_classiccloseFsTip"><![CDATA[Exit fullscreen]]></data>
+  <data name="ru_controlBar_classicautorotateOnTip"><![CDATA[Start autorotation]]></data>
+  <data name="ru_controlBar_classicautorotateOffTip"><![CDATA[Stop autorotation]]></data>
+  <data name="ru_controlBar_classicshowThumbnailsTip"><![CDATA[Show thumbnails]]></data>
+  <data name="ru_controlBar_classichideThumbnailsTip"><![CDATA[Hide thumbnails]]></data>
+  <data name="ru_controlBar_classicdisplayHelpTip"><![CDATA[Show help screen]]></data>
+  <data name="ru_controlBar_classichideHelpTip"><![CDATA[Hide help screen]]></data>
+  <data name="ru_controlBar_classicdisplayControlsTip"><![CDATA[Show controls]]></data>
+  <data name="ru_controlBar_classichideControlsTip"><![CDATA[Hide controls]]></data>
+  <data name="ru_controlBar_classicctrlmodeDragTip"><![CDATA[Change control mode]]></data>
+  <data name="ru_controlBar_classicctrlmodeMoveTip"><![CDATA[Change control mode]]></data>
+  <data name="ru_prevnexttheme2prevSceneTip"><![CDATA[Previous Scene]]></data>
+  <data name="ru_prevnexttheme2nextSceneTip"><![CDATA[Next Scene]]></data>
+
+
+  <data name="ru_vr_setup_hmd0"><![CDATA[SELECT YOUR HMD]]></data>
+  <data name="ru_vr_setup_advanced"><![CDATA[ADVANCED SETTINGS]]></data>
+  <data name="ru_vr_setup_title"><![CDATA[WEB VR SETTINGS]]></data>
+  <data name="ru_vr_setup_dvn1"><![CDATA[Device:]]></data>
+  <data name="ru_vr_setup_siz1"><![CDATA[Screen size:]]></data>
+  <data name="ru_vr_setup_ipd1"><![CDATA[IPD:]]></data>
+  <data name="ru_vr_setup_hmd1"><![CDATA[HMD:]]></data>
+  <data name="ru_vr_setup_hmd3"><![CDATA[Customize]]></data>
+  <data name="ru_vr_setup_cal"><![CDATA[Calibrate gyroscope]]></data>
+  <data name="ru_vr_setup_sav"><![CDATA[SAVE]]></data>
+  <data name="ru_vr_setup_rst"><![CDATA[RESET]]></data>
+  <data name="ru_vr_setup_simple"><![CDATA[SIMPLE]]></data>
+  <data name="ru_vr_setup_cls"><![CDATA[CLOSE]]></data>
+  <data name="ru_vr_setup_m31"><![CDATA[HMD SETTINGS]]></data>
+  <data name="ru_vr_setup_fov1"><![CDATA[FOV:]]></data>
+  <data name="ru_vr_setup_dst1"><![CDATA[Distortion:]]></data>
+  <data name="ru_vr_setup_d2tx"><![CDATA[Distortion 2:]]></data>
+  <data name="ru_vr_setup_vig1"><![CDATA[Vignette:]]></data>
+  <data name="ru_vr_setup_cac1"><![CDATA[Chromatic aberration:]]></data>
+  <data name="ru_vr_setup_olp1"><![CDATA[Overlap:]]></data>
+  <data name="ru_vr_setup_m35"><![CDATA[RETURN]]></data>
+  <data name="ru_vr_setup_cb1"><![CDATA[GYROSCOPE]]></data>
+  <data name="ru_vr_setup_cb2"><![CDATA[Place the device on a flat and[br]stable surface and tab CALIBRATE[br]to correct a gyroscope drifting.]]></data>
+  <data name="ru_vr_setup_cb3"><![CDATA[CALIBRATE]]></data>
+  <data name="ru_vr_setup_cb4"><![CDATA[RESET]]></data>
+  <data name="ru_vr_setup_cb5"><![CDATA[RETURN]]></data>
+  <data name="ru_vr_setup_cb6"><![CDATA[Calibrating...]]></data>
+  <data name="ru_vr_setup_cb7"><![CDATA[Successful calibration]]></data>
+  <data name="ru_vr_setup_cb8"><![CDATA[Calibration failed]]></data>
+  <data name="ru_vr_setup_unavailable"><![CDATA[VR mode[br]is unavailable on your device]]></data>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</krpano>
